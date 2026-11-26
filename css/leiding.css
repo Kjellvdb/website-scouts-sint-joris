@@ -35,15 +35,6 @@ main .leiding-info img {
   object-fit: cover;
   border-radius: 50%;
 }
-main .progressive {
-  width: 100%;
-  height: auto;
-  filter: blur(5px);
-  transition: filter 0.5s ease-in-out;
-}
-main .loaded {
-  filter: blur(0);
-}
 main .leiding-info p {
   margin-top: 0.3rem;
   font-weight: 600;

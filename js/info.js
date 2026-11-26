@@ -14,7 +14,6 @@ function openLightbox(src) {
   lightbox.style.display = 'flex';
   lightboxImg.src = src;
   caption.innerHTML = 'Tip: Bekijk dit schema goed voor je begint te naaien!';
-  document.body.style.overflow = 'hidden';
   document.documentElement.style.overflow = 'hidden';
   document.body.style.overflow = 'hidden';
 }

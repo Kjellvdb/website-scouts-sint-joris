@@ -1,4 +1,75 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+/* bebas-neue-regular - latin */
+@font-face {
+  font-family: 'Bebas Neue';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/bebas-neue-v16-latin-regular.woff2') format('woff2');
+}
+/* google-sans-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/google-sans-v76-latin-regular.woff2') format('woff2');
+}
+/* google-sans-italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Google Sans';
+  font-style: italic;
+  font-weight: 400;
+  src: url('../fonts/google-sans-v76-latin-italic.woff2') format('woff2');
+}
+/* google-sans-500 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/google-sans-v76-latin-500.woff2') format('woff2');
+}
+/* google-sans-500italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Google Sans';
+  font-style: italic;
+  font-weight: 500;
+  src: url('../fonts/google-sans-v76-latin-500italic.woff2') format('woff2');
+}
+/* google-sans-600 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/google-sans-v76-latin-600.woff2') format('woff2');
+}
+/* google-sans-600italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Google Sans';
+  font-style: italic;
+  font-weight: 600;
+  src: url('../fonts/google-sans-v76-latin-600italic.woff2') format('woff2');
+}
+/* google-sans-700 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/google-sans-v76-latin-700.woff2') format('woff2');
+}
+/* google-sans-700italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Google Sans';
+  font-style: italic;
+  font-weight: 700;
+  src: url('../fonts/google-sans-v76-latin-700italic.woff2') format('woff2');
+}
 
 * {
   margin: 0;

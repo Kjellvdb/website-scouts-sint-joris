@@ -1,9 +1,6 @@
 <!doctype html>
 <html lang="nl">
   <head>
-    <link rel="stylesheet" href="https://cdn.widgets.vlaanderen.be/2.x/vlaanderen-ui.css" />
-    <script src="https://cdn.lordicon.com/lordicon.js"></script>
-
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
@@ -43,8 +40,8 @@
     <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
     <link rel="icon" type="image/webp" sizes="48x48" href="/img/logo.webp" />
     <link rel="apple-touch-icon" sizes="180x180" href="/img/logo.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" href="fonts/bebas-neue-v16-latin-regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/google-sans-v76-latin-regular.woff2" as="font" type="font/woff2" crossorigin />
 
     <script type="application/ld+json">
       {
@@ -91,7 +88,7 @@
   <body>
     <header id="top">
       <nav>
-        <img class="logo" src="img/logo.webp" alt="Logo Scouts Sint-Joris" loading="lazy" />
+        <img class="logo" src="img/logo.webp" alt="Logo Scouts Sint-Joris" width="577" height="600" />
 
         <ul class="nav-links">
           <li><a href="index.html">Welkom</a></li>
@@ -104,7 +101,12 @@
         </ul>
 
         <a class="admin" href="https://groepsadmin.scoutsengidsenvlaanderen.be/" title="Ga naar Groepsadministratie">
-          <img src="img/groepsadmin.svg" alt="Groepsadministratie Scouts & Gidsen Vlaanderen" loading="lazy" />
+          <img
+            src="img/groepsadmin.svg"
+            alt="Groepsadministratie Scouts & Gidsen Vlaanderen"
+            width="504"
+            height="345"
+          />
         </a>
 
         <button class="hamburger" aria-label="Menu openen/sluiten">
@@ -253,7 +255,7 @@
                   colors="primary:#121331,secondary:#ebe6ef,tertiary:#000000,quaternary:#f24c00"
                 >
                 </lord-icon>
-                <time datetime="2026-01-29T14:00-17:00">Zondag: 14u00 - 17u00</time>
+                <time>Zondag: 14u00 - 17u00</time>
               </div>
               <p>
                 <strong>E-mail</strong><br />

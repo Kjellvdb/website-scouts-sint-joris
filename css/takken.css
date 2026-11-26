@@ -112,15 +112,6 @@ main .carousel-slide img {
   object-position: center;
   display: block;
 }
-main .progressive {
-  width: 100%;
-  height: auto;
-  filter: blur(5px);
-  transition: filter 0.5s ease-in-out;
-}
-main .loaded {
-  filter: blur(0);
-}
 main .carousel-btn {
   position: absolute;
   top: 50%;

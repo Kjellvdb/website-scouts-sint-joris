@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function getSlideData(index) {
     const img = slides[index].querySelector('img');
-    const src = img?.dataset.full || img?.currentSrc || img?.src || '';
+    const src = img?.currentSrc || img?.src || '';
     const alt = img?.alt?.trim() || 'Moment van Scouts Sint-Joris';
     return { src, alt };
   }

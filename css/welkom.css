@@ -17,16 +17,6 @@ header .group {
   height: auto;
   display: block;
 }
-header .progressive {
-  width: 100%;
-  height: auto;
-  filter: blur(5px);
-  clip-path: inset(0);
-  transition: filter 0.5s ease-in-out;
-}
-header .loaded {
-  filter: blur(0);
-}
 header .divider {
   position: absolute;
   bottom: -10px;

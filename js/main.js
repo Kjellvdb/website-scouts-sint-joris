@@ -22,23 +22,10 @@ hamburger.addEventListener('click', () => {
   hamburger.classList.toggle('open');
 });
 
-window.addEventListener('DOMContentLoaded', function () {
-  const progressiveImages = document.querySelectorAll('.progressive');
-  progressiveImages.forEach((img) => {
-    const fullImageSrc = img.getAttribute('data-full');
-    if (!fullImageSrc) return;
-    const tempImg = new Image();
-    tempImg.src = fullImageSrc;
-    tempImg.onload = function () {
-      img.src = fullImageSrc;
-      const picture = img.closest('picture');
-      if (picture) {
-        const sources = picture.querySelectorAll('source');
-        sources.forEach((source) => source.remove());
-      }
-      img.classList.add('loaded');
-    };
-  });
+window.addEventListener('load', () => {
+  const script = document.createElement('script');
+  script.src = 'https://cdn.lordicon.com/lordicon.js';
+  document.body.appendChild(script);
 });
 
 /* Cookie Consent Modal Logic */
